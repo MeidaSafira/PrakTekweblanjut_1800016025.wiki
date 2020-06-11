@@ -1,4 +1,10 @@
-**LANGKAH MENGERJAKAN**<br><br>
+<br><br>
+<b>NAMA   : MEIDA SAFIRA</b><br><br>
+<b>NIM    : 1800016025</b><br><br>
+<b>MATKUL : TEKWEB LANJUT A</b><br><br>
+
+======================================================================<br><br>
+LANGKAH MENGERJAKAN<br><br>
 1. Pertama, kita <b>buka Xampp dan start apache-nya</b><br>
 ![19](https://user-images.githubusercontent.com/62318532/84303198-bfc8e880-ab80-11ea-8592-fbeb6df03c68.JPG)<br><br>
 
